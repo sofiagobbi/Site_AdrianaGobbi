@@ -1,0 +1,16 @@
+MIGRAÇÃO — PENDÊNCIAS IMPORTANTES
+
+1. Abra a pasta site no VS Code. O index.html e a página de publicações já estão conectados.
+2. Antes de excluir o Blogger, exporte seu conteúdo: Configurações > Gerenciar blog > Fazer backup do conteúdo (a nomenclatura pode variar). Guarde o XML e as mídias.
+3. Para tentar salvar as sete imagens cujos endereços já eram conhecidos, abra um terminal na raiz deste pacote e execute:
+   Windows: py recuperacao/recuperar-imagens.py
+   macOS/Linux: python3 recuperacao/recuperar-imagens.py
+   O script grava imagens em site/imagens e informa falhas. Caso falhe, salve manualmente as imagens e use os nomes do manifesto recuperacao/imagens-originais.json.
+4. Não exclua o blog antes de conferir a exportação, todas as publicações, comentários relevantes, fotos, capas, vídeos e demais informações.
+5. Publique APENAS a pasta site. A pasta recuperacao é uma ferramenta privada e contém URLs antigas para tentar resgatar os arquivos.
+
+LIMITAÇÕES DESTA ENTREGA
+O blog não respondeu à consulta. O download de uma imagem de teste também falhou. Nenhum JPEG original está incluído. A página usa cores de fundo e oculta mídias ausentes.
+Foram mantidos os textos disponíveis de sete publicações e dois identificadores de vídeo. Há indicação anterior de possível oitava publicação, ainda não recuperada. Não foi possível verificar a transcrição completa, capas, comentários, contatos ou outras informações do blog.
+O conteúdo do site não acessa o domínio do Blogger nem o servidor de imagens dele. Os links do YouTube e fontes do Google continuam externos.
+As capas ilustrativas foram mantidas até a recuperação das originais. A capa do DVD local será exibida se o arquivo existir.

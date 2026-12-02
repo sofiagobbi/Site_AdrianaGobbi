@@ -1,0 +1,11 @@
+SITE ADRIANA GOBBI — DOCUMENTAÇÃO
+
+Abra index.html ou use Live Server no VS Code. Publique apenas o conteúdo da pasta site.
+O arquivo style.css define a paleta vinho, creme e dourado e as fontes compartilhadas.
+O arquivo script.js controla menu, ano e visualização das fotos.
+A pasta arquivo contém a página de publicações e seus estilos e dados.
+A pasta imagens recebe os JPEG locais, sem acesso ao Blogger durante a navegação.
+Os dois links de vídeo levam ao YouTube; sua disponibilidade não foi verificada.
+As fontes Google continuam externas, com fontes alternativas locais.
+Os contatos atuais não foram fornecidos; nenhum telefone antigo foi apresentado como atual.
+Os textos disponíveis de sete publicações foram preservados, mas não são uma exportação integral verificada.

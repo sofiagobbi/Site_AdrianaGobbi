@@ -1,0 +1,33 @@
+/* Estilos exclusivos do arquivo. Cores e fontes vêm de ../style.css. */
+.arquivo-banner { background: var(--vinho-escuro); color: var(--branco); padding: 95px 10%; border-bottom: 4px solid var(--dourado); }
+.arquivo-banner > div { max-width: 850px; }
+.arquivo-banner h1 { font-family: var(--fonte-titulo); font-size: clamp(42px, 6vw, 82px); font-weight: 500; line-height: 1.1; margin-bottom: 24px; }
+.arquivo-descricao { color: rgba(255,255,255,.8); max-width: 580px; line-height: 1.8; margin-bottom: 30px; }
+.menu a[aria-current="page"] { color: var(--vinho); border-bottom: 1px solid var(--dourado); }
+/* Pesquisa e identificação da seção */
+.topo-publicacoes { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
+.topo-publicacoes .identificacao { margin-bottom: 20px; }
+.topo-publicacoes h2 { margin-bottom: 12px; }
+.topo-publicacoes p, #contador, .nota { color: var(--cinza); font-size: 13px; line-height: 1.8; }
+#pesquisa { width: min(100%, 290px); border: 1px solid var(--dourado); padding: 15px; background: var(--branco); color: var(--texto); font: inherit; border-radius: 0; }
+#pesquisa:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--vinho); outline-offset: 4px; }
+.nota { margin: 12px 0 34px; }
+.nota a { color: var(--vinho); text-decoration: underline; }
+/* Cartões editoriais, com linhas finas e títulos serifados. */
+.lista-publicacoes { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; align-items: start; }
+.publicacao { background: var(--branco); border: 1px solid #e9e0d5; border-top: 2px solid var(--dourado); transition: border-color .3s; min-width: 0; }
+.publicacao:hover { border-color: var(--dourado); }
+.publicacao-conteudo { padding: clamp(20px,3vw,36px); }
+.data { color: var(--vinho); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+.publicacao h3 { font-family: var(--fonte-titulo); font-size: clamp(24px,3vw,34px); font-weight: 500; line-height: 1.2; margin: 12px 0 18px; }
+.publicacao p { color: var(--cinza); font-size: 14px; line-height: 1.85; white-space: pre-line; overflow-wrap: anywhere; }
+/* Fotografias originais: preserva o enquadramento integral. */
+.publicacao .galeria { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 24px; }
+.publicacao .galeria a:only-child { grid-column: 1 / -1; }
+.publicacao .galeria img { display: block; width: 100%; height: 200px; object-fit: contain; background: var(--fundo); }
+.link-original { display: table; margin-top: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--dourado); color: var(--vinho); font-size: 11px; font-weight: 700; letter-spacing: .7px; }
+.link-original:hover { color: var(--texto); }
+.sem-resultados { padding: 50px 0; color: var(--cinza); text-align: center; }
+[hidden] { display: none !important; }
+.pagina-arquivo .rodape { border-top: 1px solid #e9e0d5; }
+@media (max-width: 650px) { .arquivo-banner { padding: 70px 7%; } .topo-publicacoes { flex-direction: column; align-items: stretch; } #pesquisa { width: 100%; } .lista-publicacoes { grid-template-columns: 1fr; } .publicacao .galeria img { height: 160px; } }

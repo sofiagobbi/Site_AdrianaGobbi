@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Define a codificação para aceitar acentos e caracteres especiais -->
+    <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar a celulares, tablets e computadores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descrição que pode aparecer nos resultados de pesquisa -->
+    <meta name="description" content="Registros históricos da carreira musical de Adriana Gobbi.">
+
+    <title>Arquivo de Publicações | Adriana Gobbi</title>
+
+    <!-- Importação das fontes utilizadas no site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Conecta o arquivo de estilos CSS -->
+    <link rel="stylesheet" href="../style.css"
+    >
+    <link rel="stylesheet" href="arquivo.css">
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="../script.js" defer></script>
+    <script src="arquivo.js" defer></script>
+</head>
+<body class="pagina-arquivo">
+<header class="cabecalho">
+
+        <!-- Logo com as iniciais da artista -->
+        <a href="../index.html#inicio" class="logo">
+            <span class="logo-circulo">AG</span>
+
+            <span>
+                ADRIANA GOBBI
+                <small>MÚSICA • CULTURA • TRADIÇÃO</small>
+            </span>
+        </a>
+
+        <!-- Botão que abre o menu no celular -->
+        <button class="menu-toggle" aria-label="Abrir menu">
+            ☰
+        </button>
+
+        <!-- Links que levam às seções do site -->
+        <nav class="menu">
+            <a href="../index.html#sobre">Sobre</a>
+            <a href="../index.html#trajetoria">Trajetória</a>
+            <a href="../index.html#discografia">Discografia</a>
+            <a href="../index.html#galeria">Galeria</a>
+            <a href="#publicacoes" aria-current="page">Publicações</a>
+        </nav>
+
+        <a href="../index.html#contato" class="contato-menu">Contato ↗</a>
+
+    </header>
+<!-- Banner editorial: usa as mesmas cores e fontes da página inicial. -->
+<section class="arquivo-banner" id="topo">
+    <div>
+        <p class="subtitulo">MEMÓRIA • CULTURA • TRADIÇÃO</p>
+        <h1>Arquivo de <em>publicações.</em></h1>
+        <p class="arquivo-descricao">Registros, apresentações, entrevistas e momentos que fazem parte da trajetória de Adriana Gobbi.</p>
+        <a class="botao" href="#publicacoes">EXPLORE O ACERVO ↓</a>
+    </div>
+</section>
+<main class="secao conteudo" id="publicacoes">
+
+        <div class="topo-publicacoes">
+            <div>
+                <p class="identificacao">01 — ACERVO HISTÓRICO</p>
+                <h2>Publicações antigas</h2>
+                <p>Registros históricos de 2013.</p>
+            </div>
+
+            <!-- Campo de pesquisa das publicações -->
+            <input
+                type="search"
+                id="pesquisa"
+                placeholder="Pesquisar publicação..."
+                aria-label="Pesquisar publicação"
+            >
+        </div>
+
+        <p id="contador" role="status" aria-live="polite"></p>
+        <p class="nota">Arquivo histórico. As informações sobre carreira e agenda referem-se à época das publicações.</p>
+        <noscript>Ative o JavaScript para visualizar as publicações.</noscript>
+        <!-- O JavaScript adiciona as publicações aqui -->
+        <section id="lista-publicacoes" class="lista-publicacoes"></section>
+
+        <!-- Mensagem exibida quando não há resultados -->
+        <p id="sem-resultados" class="sem-resultados" hidden>
+            Nenhuma publicação encontrada.
+        </p>
+
+    </main>
+<footer class="rodape">
+
+        <a href="../index.html#inicio" class="logo">
+            <span class="logo-circulo">AG</span>
+            <span>ADRIANA GOBBI</span>
+        </a>
+
+        <p>
+            © <span id="ano"></span> Adriana Gobbi.
+            Todos os direitos reservados.
+        </p>
+
+        <a href="#topo">VOLTAR AO TOPO ↑</a>
+
+    </footer>
+</body>
+</html>
