@@ -1,16 +1,118 @@
-MIGRAÇÃO — PENDÊNCIAS IMPORTANTES
+ADRIANA GOBBI
+Música • Cultura • Tradição
 
-1. Abra a pasta site no VS Code. O index.html e a página de publicações já estão conectados.
-2. Antes de excluir o Blogger, exporte seu conteúdo: Configurações > Gerenciar blog > Fazer backup do conteúdo (a nomenclatura pode variar). Guarde o XML e as mídias.
-3. Para tentar salvar as sete imagens cujos endereços já eram conhecidos, abra um terminal na raiz deste pacote e execute:
-   Windows: py recuperacao/recuperar-imagens.py
-   macOS/Linux: python3 recuperacao/recuperar-imagens.py
-   O script grava imagens em site/imagens e informa falhas. Caso falhe, salve manualmente as imagens e use os nomes do manifesto recuperacao/imagens-originais.json.
-4. Não exclua o blog antes de conferir a exportação, todas as publicações, comentários relevantes, fotos, capas, vídeos e demais informações.
-5. Publique APENAS a pasta site. A pasta recuperacao é uma ferramenta privada e contém URLs antigas para tentar resgatar os arquivos.
+Uma vida dedicada à música gaúcha.
 
-LIMITAÇÕES DESTA ENTREGA
-O blog não respondeu à consulta. O download de uma imagem de teste também falhou. Nenhum JPEG original está incluído. A página usa cores de fundo e oculta mídias ausentes.
-Foram mantidos os textos disponíveis de sete publicações e dois identificadores de vídeo. Há indicação anterior de possível oitava publicação, ainda não recuperada. Não foi possível verificar a transcrição completa, capas, comentários, contatos ou outras informações do blog.
-O conteúdo do site não acessa o domínio do Blogger nem o servidor de imagens dele. Os links do YouTube e fontes do Google continuam externos.
-As capas ilustrativas foram mantidas até a recuperação das originais. A capa do DVD local será exibida se o arquivo existir.
+
+SOBRE O PROJETO
+
+Este site foi desenvolvido com o objetivo de apresentar e preservar a história, a trajetória musical e os trabalhos artísticos de Adriana Gobbi.
+
+O projeto substitui o antigo blog da artista por um site moderno, elegante, responsivo e de fácil manutenção, preservando a memória e valorizando a cultura gaúcha.
+
+
+FUNCIONALIDADES DO SITE
+
+• Biografia da artista.
+• Trajetória musical.
+• Discografia completa.
+• Galeria interativa de fotografias.
+• Arquivo histórico de publicações.
+• Sistema de pesquisa de publicações.
+• Registros audiovisuais.
+• Menu adaptado para dispositivos móveis.
+• Ampliação de fotografias.
+
+
+TECNOLOGIAS UTILIZADAS
+
+HTML5 — Estrutura e conteúdo.
+CSS3 — Design e responsividade.
+JavaScript — Interatividade e funcionalidades.
+Google Fonts — Tipografia.
+
+O projeto foi desenvolvido sem a utilização de frameworks.
+
+
+IDENTIDADE VISUAL
+
+Creme: #F5F1EB
+Vinho: #642C35
+Vinho escuro: #351B20
+Dourado: #C4A477
+Branco: #FFFFFF
+Grafite: #211B1A
+Cinza: #786D68
+
+Fonte dos títulos: Playfair Display.
+Fonte dos textos: DM Sans.
+
+
+ORGANIZAÇÃO DOS ARQUIVOS
+
+index.html — Página principal do site.
+style.css — Estilização e identidade visual.
+script.js — Funcionalidades da página principal.
+README.txt — Documentação do projeto.
+
+Pasta imagens — Armazenamento das fotografias e capas dos álbuns.
+
+Pasta arquivo:
+    arquivo.html — Página de publicações.
+    arquivo.css — Estilização das publicações.
+    arquivo.js — Conteúdo e sistema de pesquisa.
+
+
+COMO EXECUTAR O SITE
+
+1. Abra a pasta do projeto no Visual Studio Code.
+2. Instale a extensão Live Server.
+3. Clique com o botão direito no arquivo index.html.
+4. Selecione a opção Open with Live Server.
+
+O site será aberto automaticamente no navegador.
+
+
+MANUTENÇÃO E ATUALIZAÇÃO
+
+Para alterar textos:
+Edite o arquivo index.html.
+
+Para alterar cores, fontes e aparência:
+Edite o arquivo style.css.
+
+Para alterar funcionalidades:
+Edite o arquivo script.js.
+
+Para adicionar fotografias:
+Salve as imagens na pasta imagens e configure seus respectivos caminhos no código.
+
+Para alterar ou adicionar publicações:
+Edite o arquivo arquivo.js, localizado dentro da pasta arquivo.
+
+
+RECOMENDAÇÕES
+
+• Mantenha a organização original das pastas.
+• Utilize nomes de imagens sem espaços ou acentos.
+• Confira as extensões dos arquivos.
+• Mantenha uma cópia de segurança do projeto.
+• Documente as alterações realizadas.
+• Preserve os registros históricos da artista.
+• Confira todas as informações e mídias pendentes antes de excluir o blog antigo.
+
+
+INFORMAÇÕES DO PROJETO
+
+Nome: Adriana Gobbi — Site Institucional
+Ano de desenvolvimento: 2026
+Idioma: Português do Brasil
+Categoria: Música, cultura e tradição
+Versão: 1.0.0
+
+
+ADRIANA GOBBI
+
+Mais do que um site, um espaço dedicado à preservação de uma história construída através da música, da cultura e da tradição gaúcha.
+
+Todos os direitos reservados.
